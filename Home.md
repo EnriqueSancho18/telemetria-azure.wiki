@@ -20,4 +20,7 @@ Bienvenido a la Wiki del proyecto telemetria-Azure!
 
 # Video demostrativo
 
+## Definición
+En este párrafo se incluirá la definición del proyecto, el cual tendrá un enlace a la página Home
+
 
