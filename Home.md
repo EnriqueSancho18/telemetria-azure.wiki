@@ -18,6 +18,6 @@ Bienvenido a la Wiki del proyecto telemetria-Azure!
 * Azure Data Factory
 * Azure SQL Database
 
-# Video explicativo
+# Video demostración
 
 
