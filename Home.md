@@ -1,7 +1,7 @@
 Bienvenido a la Wiki del proyecto telemetria-Azure!
 
 # Presentación
-* Definición
+* Definición[Definción](https://github.com/MyHoneyBadger/awesome-github-wiki)
 * Objetivo
 * Alcance
 * Siglas y términos
