@@ -6,11 +6,11 @@ Bienvenido a la Wiki del proyecto telemetria-Azure!
 * Alcance
 * Siglas y términos
 
-# Proceso general: arquitectura en Microsoft Azure
+# Proceso general
 * Flujograma
 * Definición del proceso / funcionamiento
 
-# Explicación de configuración de recursos
+# Explicación de configuración de recursos en Microsoft Azure
 * Azure IoT Simulator
 * Azure IoT Hub
 * Azure Stream Analytics
