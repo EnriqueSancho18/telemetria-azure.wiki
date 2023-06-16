@@ -10,7 +10,7 @@ Bienvenido a la Wiki del proyecto telemetria-Azure!
 * Flujograma
 * Definición del proceso / funcionamiento
 
-# Explicación de configuración de recursos en Microsoft Azure
+# Configuración de recursos en Microsoft Azure
 * Azure IoT Simulator
 * Azure IoT Hub
 * Azure Stream Analytics
