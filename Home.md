@@ -1,7 +1,7 @@
 Bienvenido a la Wiki del proyecto telemetria-Azure!
 
 # Presentación
-* Definición
+* Definición [Definición](https://github.com/EnriqueSancho18/telemetria-azure/wiki#definici%C3%B3n)
 * Objetivo
 * Alcance
 * Siglas y términos
